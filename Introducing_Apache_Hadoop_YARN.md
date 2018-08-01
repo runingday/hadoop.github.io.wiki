@@ -7,7 +7,9 @@
 
 + In a nutshell, Hadoop YARN is an attempt to take Apache Hadoop beyond MapReduce for data-processing.
 - 简而言之，Hadoop Yarn 试图使 Apache Hadoop在数据处理上超越MapReduce。 
-As folks are aware, Hadoop HDFS is the data storage layer for Hadoop and MapReduce was the data-processing layer. However, the MapReduce algorithm, by itself, isn’t sufficient for the very wide variety of use-cases we see Hadoop being employed to solve. With YARN, Hadoop now has a generic resource-management and distributed application framework, where by, one can implement multiple data processing applications customized for the task at hand. Hadoop MapReduce is now one such application for YARN and I see several others given my vantage point – in future you will see MPI, graph-processing, simple services etc.; all co-existing with MapReduce applications in a Hadoop YARN cluster.
+
++ As folks are aware, Hadoop HDFS is the data storage layer for Hadoop and MapReduce was the data-processing layer. However, the MapReduce algorithm, by itself, isn’t sufficient for the very wide variety of use-cases we see Hadoop being employed to solve. With YARN, Hadoop now has a generic resource-management and distributed application framework, where by, one can implement multiple data processing applications customized for the task at hand. Hadoop MapReduce is now one such application for YARN and I see several others given my vantage point – in future you will see MPI, graph-processing, simple services etc.; all co-existing with MapReduce applications in a Hadoop YARN cluster.
+- 大家都知道，Hadoop HDFS是Hadoop的数据存储层，MapReduce是数据处理层。但是，MapReduce算法本身并不足以满足我们所看到的Hadoop用于解决各种用例。 通过YARN, Hadoop现在拥有一个通用的资源管理和分布式应用程序框架，为实现手头任务，可以在其中定制多个数据处理程序。现在MapReduce是Yarn的一个这样的应用程序。我看到的其他几个展示给我有利的观点。在将来，你会看到MPI,图像处理，简单的服务等; 所有这些都与Hadoop Yarn集群中的MapReduce应用程序共存.    
 
 ## IMPLICATIONS FOR THE APACHE HADOOP DEVELOPER COMMUNITY
 I’d like to take a brief moment to walk folks through the implications of making Hadoop YARN as a sub-project, particularly for members of the Hadoop developer community.
