@@ -30,7 +30,7 @@
 
 
 ## CONCLUSION
-Overall, having Hadoop YARN as a sub-project of Apache Hadoop is a significant milestone for Hadoop several years in the making. Personally, it is very exciting given that this journey started more than 4 years ago with https://issues.apache.org/jira/browse/MAPREDUCE-279. It’s a great pleasure, and honor, to get to this point by collaborating with a fantastic community that is driving Apache Hadoop.
-
++ Overall, having Hadoop YARN as a sub-project of Apache Hadoop is a significant milestone for Hadoop several years in the making. Personally, it is very exciting given that this journey started more than 4 years ago with https://issues.apache.org/jira/browse/MAPREDUCE-279. It’s a great pleasure, and honor, to get to this point by collaborating with a fantastic community that is driving Apache Hadoop.
+- 总的来说，将Hadoop YARN作为Apache Hadoop的子项目是Hadoop几年来的一个重要里程碑。就个人而言，这是一次非常令人兴奋的事情，因为这个旅程始于4年前的https://issues.apache.org/jira/browse/MAPREDUCE-279。通过与推动Apache Hadoop的社区合作来实现这一点，我感到非常高兴与荣幸。 
 ## 文章出自
 https://hortonworks.com/blog/introducing-apache-hadoop-yarn/
