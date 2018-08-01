@@ -2,7 +2,8 @@
 + I’m thrilled to announce that the Apache Hadoop community has decided to promote the next-generation Hadoop data-processing framework, i.e. YARN, to be a sub-project of Apache Hadoop in the ASF!
 - 我很高兴的宣布: Apache Hadoop 社区已决定推广下一代Hadoop 数据处理框架，即YARN,成为ASF中Apache Hadoop的子项目. 
 
-**Apache Hadoop YARN** joins Hadoop Common (core libraries), Hadoop HDFS (storage) and Hadoop MapReduce (the MapReduce implementation) as the sub-projects of the Apache Hadoop which, itself, is a Top Level Project in the Apache Software Foundation. Until this milestone, YARN was a part of the Hadoop MapReduce project and now is poised to stand up on it’s own as a sub-project of Hadoop.
++ **Apache Hadoop YARN** joins Hadoop Common (core libraries), Hadoop HDFS (storage) and Hadoop MapReduce (the MapReduce implementation) as the sub-projects of the Apache Hadoop which, itself, is a Top Level Project in the Apache Software Foundation. Until this milestone, YARN was a part of the Hadoop MapReduce project and now is poised to stand up on it’s own as a sub-project of Hadoop.
+- **Apache Hadoop YARN** 作为Apache Hadoop的子项目加入了hadoop共用（核心库）,Hadoop HDFS (存储）和 Hadoop MapReduce (Mapreduce的实现），它本身在Apache软件基金会是一个顶级项目。在这个里程碑之前，YARN是Hadoop MapReduce项目的一部分，现在已经准备好成为Hadoop的子项目. 
 
 In a nutshell, Hadoop YARN is an attempt to take Apache Hadoop beyond MapReduce for data-processing.
 
