@@ -15,12 +15,16 @@
 + I’d like to take a brief moment to walk folks through the implications of making Hadoop YARN as a sub-project, particularly for members of the Hadoop developer community.
 - 我想花一点时间来说明将Hadoop YARN作为子项目的意义，尤其是对于Hadoop开发社区的成员。
 
-We will now see a top-level hadoop-yarn-project source folder in Hadoop trunk.
-We will now use a separate jira project for issue tracking for YARN i.e. https://issues.apache.org/jira/browse/YARN
-We will also use a new yarn-dev@hadoop.apache.org mailing list for collaboration.
-We will continue to co-release a single Apache Hadoop release that will include the Common, HDFS, YARN and MapReduce sub-projects.
-If you would like to play with YARN please download the latest hadoop-2 release from the ASF and start contributing – either to core YARN sub-project or start building your cool application on top!
-
++ We will now see a top-level hadoop-yarn-project source folder in Hadoop trunk.
+- 我们将在Hadoop主干中看到一个高级的hadoop-yarn-project源文件夹
++ We will now use a separate jira project for issue tracking for YARN i.e. 
+- 我们将使用一个单独的jira项目来跟踪YARN的问题，即 https://issues.apache.org/jira/browse/YARN 
++ We will also use a new yarn-dev@hadoop.apache.org mailing list for collaboration.
+- 我们还将使用新的yarn-dev@hadoop.apache.org邮件列表进行协作
++ We will continue to co-release a single Apache Hadoop release that will include the Common, HDFS, YARN and MapReduce sub-projects.
+- 我们将继续发布一个单独的Apache Hadoop 版本，其中包括Common, HDFS, YARN和MapReduce子项目。 
++ If you would like to play with YARN please download the latest hadoop-2 release from the ASF and start contributing – either to core YARN sub-project or start building your cool application on top!
+- 如果你想参与YARN的乐趣，请从ASF下载最新的Hadoop-2版本并开始贡献-要么是核心YARN子项目，要么开始构建您的应用!
 Please do remember that hadoop-2 is still deemed alpha quality by the Apache Hadoop community, but YARN itself shows a lot of promise and we are excited by the future possibilities!
 
 ## CONCLUSION
