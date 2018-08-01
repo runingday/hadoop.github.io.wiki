@@ -1,5 +1,7 @@
-APACHE HADOOP YARN – BACKGROUND & OVERVIEW
-Celebrating the significant milestone that was Apache Hadoop YARN being promoted to a full-fledged sub-project of Apache Hadoop in the ASF we present the first blog in a multi-part series on Apache Hadoop YARN – a general-purpose, distributed, application management framework that supersedes the classic Apache Hadoop MapReduce framework for processing data in Hadoop clusters.
+## APACHE HADOOP YARN – BACKGROUND & OVERVIEW
++ Celebrating the significant milestone that was Apache Hadoop YARN being promoted to a full-fledged sub-project of Apache Hadoop in the ASF we present the first blog in a multi-part series on Apache Hadoop YARN – a general-purpose, distributed, application management framework that supersedes the classic Apache Hadoop MapReduce framework for processing data in Hadoop clusters.
+- 庆祝Apache Hadoop YARN在ASF中被提升为Apache Hadoop的完整子项目的重要里程碑，我们在Apache Hadoop YARN的多部分系列中提供了第一篇博客 - 一个通用的，分布式的应用程序管理该框架取代了用于处理Hadoop集群中数据的经典Apache Hadoop MapReduce框架。
+
 
 MAPREDUCE – THE PARADIGM
 Essentially, the MapReduce model consists of a first, embarrassingly parallel, map phase where input data is split into discreet chunks to be processed. It is followed by the second and final reduce phase where the output of the map phase is aggregated to produce the desired result. The simple, and fairly restricted, nature of the programming model lends itself to very efficient and extremely large-scale implementations across thousands of cheap, commodity nodes.
