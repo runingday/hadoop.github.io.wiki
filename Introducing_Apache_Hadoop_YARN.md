@@ -21,3 +21,6 @@ Please do remember that hadoop-2 is still deemed alpha quality by the Apache Had
 
 ## CONCLUSION
 Overall, having Hadoop YARN as a sub-project of Apache Hadoop is a significant milestone for Hadoop several years in the making. Personally, it is very exciting given that this journey started more than 4 years ago with https://issues.apache.org/jira/browse/MAPREDUCE-279. It’s a great pleasure, and honor, to get to this point by collaborating with a fantastic community that is driving Apache Hadoop.
+
+## 文章出自
+https://hortonworks.com/blog/introducing-apache-hadoop-yarn/
