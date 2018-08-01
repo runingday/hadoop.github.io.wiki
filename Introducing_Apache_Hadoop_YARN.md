@@ -12,7 +12,8 @@
 - 大家都知道，Hadoop HDFS是Hadoop的数据存储层，MapReduce是数据处理层。但是，MapReduce算法本身并不足以满足我们所看到的Hadoop用于解决各种用例。 通过YARN, Hadoop现在拥有一个通用的资源管理和分布式应用程序框架，为实现手头任务，可以在其中定制多个数据处理程序。现在MapReduce是Yarn的一个这样的应用程序。我看到的其他几个展示给我有利的观点。在将来，你会看到MPI,图像处理，简单的服务等; 所有这些都与Hadoop Yarn集群中的MapReduce应用程序共存.    
 
 ## IMPLICATIONS FOR THE APACHE HADOOP DEVELOPER COMMUNITY
-I’d like to take a brief moment to walk folks through the implications of making Hadoop YARN as a sub-project, particularly for members of the Hadoop developer community.
++ I’d like to take a brief moment to walk folks through the implications of making Hadoop YARN as a sub-project, particularly for members of the Hadoop developer community.
+- 我想花一点时间来说明将Hadoop YARN作为子项目的意义，尤其是对于Hadoop开发社区的成员。
 
 We will now see a top-level hadoop-yarn-project source folder in Hadoop trunk.
 We will now use a separate jira project for issue tracking for YARN i.e. https://issues.apache.org/jira/browse/YARN
