@@ -1,2 +1,5 @@
 * [Introducing Apache Hadoop YARN](./Introducing_Apache_Hadoop_YARN)
-* [Background and an Overview](./Background and an Overview)
+* [Background and an Overview](./Background_and_an_Overview)
+* [Concepts and Applications](./Concepts_and_Applications)
+* [ResourceManager](./ResourceManager)
+* [NodeManager](./NodeManager)
