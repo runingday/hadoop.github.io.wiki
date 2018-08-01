@@ -25,7 +25,9 @@
 - 我们将继续发布一个单独的Apache Hadoop 版本，其中包括Common, HDFS, YARN和MapReduce子项目。 
 + If you would like to play with YARN please download the latest hadoop-2 release from the ASF and start contributing – either to core YARN sub-project or start building your cool application on top!
 - 如果你想参与YARN的乐趣，请从ASF下载最新的Hadoop-2版本并开始贡献-要么是核心YARN子项目，要么开始构建您的应用!
-Please do remember that hadoop-2 is still deemed alpha quality by the Apache Hadoop community, but YARN itself shows a lot of promise and we are excited by the future possibilities!
++ Please do remember that hadoop-2 is still deemed alpha quality by the Apache Hadoop community, but YARN itself shows a lot of promise and we are excited by the future possibilities!
+- 请记住，Hadoop-2仍然被Apache Hadoop社区认为是alpha特性，但是YARN本身显示出许多希望，我们对未来的可能性感到兴奋。 
+
 
 ## CONCLUSION
 Overall, having Hadoop YARN as a sub-project of Apache Hadoop is a significant milestone for Hadoop several years in the making. Personally, it is very exciting given that this journey started more than 4 years ago with https://issues.apache.org/jira/browse/MAPREDUCE-279. It’s a great pleasure, and honor, to get to this point by collaborating with a fantastic community that is driving Apache Hadoop.
